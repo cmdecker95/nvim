@@ -18,5 +18,4 @@ lua/
     explorer.lua         -- nvim-tree in place of snacks explorer
     telescope.lua        -- <leader>ff = all files
     lsp.lua              -- extra servers, inlay hints off
-    tmux.lua
 ```
