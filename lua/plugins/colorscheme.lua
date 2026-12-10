@@ -1,4 +1,4 @@
-local colorscheme = "catppuccin"
+local colorscheme = "kanagawa-dragon"
 
 return {
 	{ "LazyVim/LazyVim", opts = { colorscheme = colorscheme } },
